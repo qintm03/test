@@ -1,0 +1,1 @@
+import{bW as m,bX as e}from"./index-0KP28Pp8.js";import{c as s}from"./query-CsvMKKEd.js";import{g as p}from"./FeatureSet-CRNYOuRH.js";async function R(r,o,t,a){const n=await u(r,o,t,a);return p.fromJSON(n)}async function u(r,o,t,a){const n=m(r),f={...t},c=e.from(o),{data:i}=await s(n,c,c.sourceSpatialReference,f,a);return i}export{u as a,R as s};
